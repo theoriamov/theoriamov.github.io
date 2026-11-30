@@ -255,6 +255,39 @@ const PROJETOS = [
         "src": "assets/midia/video-com-ia/anuncios-cinematograficos-com-ia/03-middleman.mp4",
         "poster": "assets/midia/video-com-ia/anuncios-cinematograficos-com-ia/03-middleman-thumb.jpg",
         "vertical": true
+      },
+      {
+        "tipo": "video",
+        "src": "assets/midia/video-com-ia/anuncios-cinematograficos-com-ia/04-navio-porta-conteineres.mp4",
+        "poster": "assets/midia/video-com-ia/anuncios-cinematograficos-com-ia/04-navio-porta-conteineres-thumb.jpg",
+        "vertical": false
+      },
+      {
+        "tipo": "video",
+        "src": "assets/midia/video-com-ia/anuncios-cinematograficos-com-ia/05-agencia-de-viagens.mp4",
+        "poster": "assets/midia/video-com-ia/anuncios-cinematograficos-com-ia/05-agencia-de-viagens-thumb.jpg",
+        "vertical": true
+      }
+    ]
+  },
+  {
+    "categoria": "portifolio-eua",
+    "titulo": "Automotivo",
+    "ano": "",
+    "capa": "assets/midia/portifolio-eua/automotivo/01-silverado-win-this-thumb.jpg",
+    "redes": {},
+    "itens": [
+      {
+        "tipo": "video",
+        "src": "assets/midia/portifolio-eua/automotivo/01-silverado-win-this.mp4",
+        "poster": "assets/midia/portifolio-eua/automotivo/01-silverado-win-this-thumb.jpg",
+        "vertical": true
+      },
+      {
+        "tipo": "video",
+        "src": "assets/midia/portifolio-eua/automotivo/02-silverado-the-sound.mp4",
+        "poster": "assets/midia/portifolio-eua/automotivo/02-silverado-the-sound-thumb.jpg",
+        "vertical": true
       }
     ]
   },
@@ -1156,6 +1189,30 @@ const PROJETOS = [
         "src": "assets/midia/portifolio-eua/reels/09-casa-de-ferias.mp4",
         "poster": "assets/midia/portifolio-eua/reels/09-casa-de-ferias-thumb.jpg",
         "vertical": true
+      },
+      {
+        "tipo": "video",
+        "src": "assets/midia/portifolio-eua/reels/10-lyrical-liquidity.mp4",
+        "poster": "assets/midia/portifolio-eua/reels/10-lyrical-liquidity-thumb.jpg",
+        "vertical": true
+      },
+      {
+        "tipo": "video",
+        "src": "assets/midia/portifolio-eua/reels/11-barbearia-design-de-corte.mp4",
+        "poster": "assets/midia/portifolio-eua/reels/11-barbearia-design-de-corte-thumb.jpg",
+        "vertical": true
+      },
+      {
+        "tipo": "video",
+        "src": "assets/midia/portifolio-eua/reels/12-barbearia-degrade.mp4",
+        "poster": "assets/midia/portifolio-eua/reels/12-barbearia-degrade-thumb.jpg",
+        "vertical": true
+      },
+      {
+        "tipo": "video",
+        "src": "assets/midia/portifolio-eua/reels/13-salao-corte-passo-a-passo.mp4",
+        "poster": "assets/midia/portifolio-eua/reels/13-salao-corte-passo-a-passo-thumb.jpg",
+        "vertical": true
       }
     ]
   },
@@ -1196,6 +1253,11 @@ const PROJETOS = [
         "tipo": "youtube",
         "id": "YvmUsIe6v_o",
         "titulo": "35 Peleas Invicto. Un Mexicano lo humilló en 12 Rounds."
+      },
+      {
+        "tipo": "youtube",
+        "id": "GJ_xzg0lY8o",
+        "titulo": "6 Christmas Ornament Painting Ideas You'll Want to TRY!"
       }
     ]
   }

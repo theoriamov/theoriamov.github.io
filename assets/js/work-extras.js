@@ -22,11 +22,17 @@ const WORK_EXTRAS = [
   vid("knicks-mahjong-reel", "Not your grandma's mahjong: event promo reel with kinetic text", "reels"),
   vid("vacation-rental-reel", "Vacation rental reel: themed rooms with kinetic captions (Portuguese)", "reels"),
   vid("brightside-rowing-reel", "Brightside Rowing: brand reel with kinetic text and giveaway call to action", "reels"),
+  vid("real-estate-finance-reel", "Real estate finance reel: mortgage math with UI motion graphics", "reels"),
+  vid("barbershop-haircut-design-reel", "Barbershop reel: haircut design explained with paper-collage motion graphics", "reels"),
+  vid("barbershop-fade-reel", "Barbershop reel: fade step by step with numbered chapters", "reels"),
+  vid("hair-salon-cut-reel", "Hair salon reel: haircut step by step with on-screen labels", "reels"),
   vid("freelancer-intro-video", "Video editor intro: talking head with motion graphics and text behind the subject", "reels", false),
   // ---- AI Video Ads ----
   vid("ai-cinematic-reel", "AI video reel: cinematic historical scenes made with AI", "ai", false),
   vid("ai-zone-of-genius-ad", "Zone of Genius: AI cinematic ad with narration, kinetic captions and sound design", "ai"),
   vid("ai-middleman-ad", "The Middleman: AI cinematic ad with narration and motion graphics (1-minute preview)", "ai"),
+  vid("ai-container-ship-hook", "Notre Dame container ship: AI cinematic story hook with map animation", "ai", false),
+  vid("ai-travel-agency-reel", "Travel agency reel: AI scenes, maps and kinetic captions (Spanish)", "ai"),
   vid("minotauro-energy-ad", "Minotauro Energy: AI commercial", "ai"),
   vid("ai-perfume-ad", "AI product ad: perfume", "ai", false),
   vid("property-mailers-explainer", "Adocs Property Mailers: AI-made narrated product explainer with UI animation", "ai", false),
@@ -42,6 +48,7 @@ const WORK_EXTRAS = [
   { tipo: "youtube", id: "0gtZbfR_lnI", titulo: "Fiverr intro video: who I am and how I edit", categoria: "youtube" },
   { tipo: "youtube", id: "BmCNkSZKHd8", titulo: "DIY water filter experiment: science YouTube video", categoria: "youtube" },
   { tipo: "youtube", id: "YvmUsIe6v_o", titulo: "35 fights unbeaten: boxing YouTube video (Spanish)", categoria: "youtube" },
+  { tipo: "youtube", id: "GJ_xzg0lY8o", titulo: "6 Christmas ornament painting ideas: DIY YouTube video", categoria: "youtube" },
   // ---- YouTube Clips (cortes de vídeos longos) ----
   vid("finance-clip-motion", "Finance clip: short cut from a long video with data-driven motion graphics", "clips"),
   vid("podcast-wellness-reel", "Podcast clip: captions, B-roll and motion graphics for a wellness brand", "clips"),
@@ -81,6 +88,8 @@ const WORK_EXTRAS = [
   vid("juspago-ente-devedor", "Juspago: educational video for a fintech", "business"),
   vid("juspago-about", "Juspago: brand explainer with UI animation", "business"),
   // ---- Automotive ----
+  vid("silverado-win-this-ad", "Chevy Silverado Trail Boss giveaway: \"Win This\" dealership ad", "auto"),
+  vid("silverado-the-sound-ad", "Chevy Silverado Trail Boss giveaway: \"The Sound\" ad with kinetic text", "auto"),
   vid("car-reel-wrap-shop", "Car wrap shop: process and before/after reel", "auto"),
   vid("car-reel-dealership", "Car dealership: talking-head reel with macro details", "auto"),
 ];
