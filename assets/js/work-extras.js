@@ -62,6 +62,7 @@ const WORK_EXTRAS = [
   // ---- Documentary ----
   vid("documentary-process", "Documentary editing process: B-roll research, sound design and motion", "documentary", false),
   vid("undersea-cables-documentary", "Undersea internet cables: documentary YouTube video with 3D maps and motion graphics", ["documentary", "youtube"], false),
+  vid("antarctica-shortcut-documentary", "Antarctica shortcut: geography documentary sample with maps and narration", "documentary", false),
   vid("lake-tahoe-documentary", "Lake Tahoe: geography documentary with animated 3D maps", "documentary", false),
   { tipo: "youtube", id: "1bMs1gvvmUA", titulo: "Stalin's Secret: full WWII documentary on YouTube (archival footage, narration, maps)", categoria: "documentary" },
   vid("megalodon-documentary", "Megalodon: documentary edit with narration and sound design", "documentary", false),

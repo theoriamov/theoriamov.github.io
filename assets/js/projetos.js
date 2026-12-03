@@ -488,6 +488,12 @@ const PROJETOS = [
         "vertical": false
       },
       {
+        "tipo": "video",
+        "src": "assets/midia/documentario/documentarios/10-antarctica-shortcut.mp4",
+        "poster": "assets/midia/documentario/documentarios/10-antarctica-shortcut-thumb.jpg",
+        "vertical": false
+      },
+      {
         "tipo": "youtube",
         "id": "1bMs1gvvmUA",
         "titulo": "Stalin's Secret: documentário completo de 2ª Guerra"

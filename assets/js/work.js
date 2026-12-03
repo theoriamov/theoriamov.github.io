@@ -64,6 +64,7 @@
     "assets/midia/portifolio-eua/reels/09-casa-de-ferias.mp4",
     "assets/midia/motion-graphics/explainers-e-motion/07-herbal-pitahaya.mp4",
     "assets/midia/documentario/documentarios/09-cabos-submarinos.mp4",
+    "assets/midia/documentario/documentarios/10-antarctica-shortcut.mp4",
     "assets/midia/youtube/cortes-do-youtube/01-corte-financas.mp4",
     "assets/midia/youtube/cortes-do-youtube/02-podcast-bem-estar.mp4",
     "yt:BmCNkSZKHd8",
