@@ -12,6 +12,7 @@ const vid = (nome, titulo, categoria, vertical = true) => ({ tipo: "video", src:
 
 const WORK_EXTRAS = [
   // ---- Reels & Social ----
+  vid("voce-sabia-ocean-facts-short", "Faceless short in Portuguese: 3 ocean facts with word-by-word captions", "reels"),
   vid("before-after-reel-2", "Before and after: raw vs edited talking-head reel", "reels"),
   vid("before-after-reel-4", "Before and after: education brand ad with kinetic text", "reels"),
   vid("digital-asset-empire-motion", "Podcast reel with kinetic captions and motion graphics", "reels"),
@@ -53,6 +54,7 @@ const WORK_EXTRAS = [
   // ---- YouTube Clips (cortes de vídeos longos) ----
   vid("finance-clip-motion", "Finance clip: short cut from a long video with data-driven motion graphics", "clips"),
   vid("podcast-wellness-reel", "Podcast clip: captions, B-roll and motion graphics for a wellness brand", "clips"),
+  vid("podcast-cut-speaker-reframe", "Podcast clip in Portuguese: speaker-tracking reframe and dynamic captions", "clips"),
   // ---- Animated Explainers (faceless YouTube, illustration only) ----
   vid("grandpa-max-full-explainer", "Grandpa Max: full 11-minute animated YouTube explainer (2D characters, charts and UI)", "explainer", false),
   vid("psychology-animated-explainer", "Social psychology: hand-drawn animated YouTube explainer", "explainer", false),
@@ -65,6 +67,7 @@ const WORK_EXTRAS = [
   vid("undersea-cables-documentary", "Undersea internet cables: documentary YouTube video with 3D maps and motion graphics", ["documentary", "youtube"], false),
   vid("antarctica-shortcut-documentary", "Antarctica shortcut: geography documentary sample with maps and narration", "documentary", false),
   vid("cesium-137-goiania-documentary", "Cesium-137: the blue glow of Goiânia (documentary in Portuguese)", "documentary", false),
+  vid("apollo-13-houston-problem-documentary", "Apollo 13: \"Houston, we've had a problem\" (documentary)", "documentary", false),
   vid("lake-tahoe-documentary", "Lake Tahoe: geography documentary with animated 3D maps", "documentary", false),
   { tipo: "youtube", id: "1bMs1gvvmUA", titulo: "Stalin's Secret: full WWII documentary on YouTube (archival footage, narration, maps)", categoria: "documentary" },
   vid("megalodon-documentary", "Megalodon: documentary edit with narration and sound design", "documentary", false),
@@ -102,10 +105,15 @@ const WORK_EXTRAS = [
   // ---- Sports & Fitness ----
   vid("haldryn-endurance-watch-spec-ad", "HALDRYN: black-and-white sports watch spec ad with voiceover", "sports"),
   vid("gym-cinematic-dark-reel", "Cinematic gym reel: dark teal grade and beat-synced cuts", "sports"),
+  vid("gym-golden-light-reel", "Cinematic gym reel: golden window light and slow motion", "sports"),
   // ---- Real Estate ----
   vid("luxury-home-tour-reel", "Luxury home tour: real estate listing reel", "realestate"),
   // ---- UGC ----
   vid("ugc-vitamin-c-serum-ad", "UGC-style ad: vitamin C serum (Portuguese)", "ugc"),
   // ---- Travel ----
   vid("maldives-resort-travel-reel", "Maldives resort: travel reel with animated route map", "travel"),
+  // ---- Events ----
+  vid("solar-fest-aftermovie-reel", "SOLAR FEST: festival aftermovie reel", "events"),
+  // ---- Fashion ----
+  vid("corisco-fit-check-fashion-reel", "CORISCO: fashion fit-check reel with flash transitions", "fashion"),
 ];

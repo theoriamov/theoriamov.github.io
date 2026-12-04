@@ -10,6 +10,7 @@
     { id: "realestate", nome: "Real Estate" },
     { id: "ugc", nome: "UGC" },
     { id: "travel", nome: "Travel" },
+    { id: "fashion", nome: "Fashion" },
     { id: "business", nome: "Brand & Business" },
     { id: "food", nome: "Food & Restaurants" },
     { id: "youtube", nome: "YouTube" },
