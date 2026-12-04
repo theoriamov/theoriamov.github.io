@@ -64,6 +64,7 @@ const WORK_EXTRAS = [
   vid("documentary-process", "Documentary editing process: B-roll research, sound design and motion", "documentary", false),
   vid("undersea-cables-documentary", "Undersea internet cables: documentary YouTube video with 3D maps and motion graphics", ["documentary", "youtube"], false),
   vid("antarctica-shortcut-documentary", "Antarctica shortcut: geography documentary sample with maps and narration", "documentary", false),
+  vid("cesium-137-goiania-documentary", "Cesium-137: the blue glow of Goiânia (documentary in Portuguese)", "documentary", false),
   vid("lake-tahoe-documentary", "Lake Tahoe: geography documentary with animated 3D maps", "documentary", false),
   { tipo: "youtube", id: "1bMs1gvvmUA", titulo: "Stalin's Secret: full WWII documentary on YouTube (archival footage, narration, maps)", categoria: "documentary" },
   vid("megalodon-documentary", "Megalodon: documentary edit with narration and sound design", "documentary", false),
@@ -75,6 +76,7 @@ const WORK_EXTRAS = [
   { tipo: "youtube", id: "1Na6ipU6JEE", titulo: "Pompeii, 72 AD: documentary edit", categoria: "documentary" },
   // ---- Motion Graphics ----
   vid("motivation-vs-discipline-motion-reel", "Motivation vs Discipline: minimalist motion graphics reel", "motion"),
+  vid("kinetic-typography-music-reel", "Kinetic typography music reel: beat-synced text and neon grade", "motion"),
   vid("saas-launch-motion", "SaaS product launch: UI motion graphics (spec ad)", "motion", false),
   vid("herbal-pitahaya-retail-screen", "Herbal Pitahaya: ultra-wide retail screen animation", "motion", false),
   vid("dove-derma-retail-screen", "Dove Derma: ultra-wide retail screen animation (spec sample)", "motion", false),
@@ -90,14 +92,16 @@ const WORK_EXTRAS = [
   // ---- Brand & Business ----
   vid("juspago-ente-devedor", "Juspago: educational video for a fintech", "business"),
   vid("juspago-about", "Juspago: brand explainer with UI animation", "business"),
+  vid("onda-x1-speaker-product-ad", "ONDA X1 speaker: 3D product ad for e-commerce (Blender)", "business"),
   // ---- Automotive ----
   vid("silverado-win-this-ad", "Chevy Silverado Trail Boss giveaway: \"Win This\" dealership ad", "auto"),
   vid("silverado-the-sound-ad", "Chevy Silverado Trail Boss giveaway: \"The Sound\" ad with kinetic text", "auto"),
   vid("car-reel-wrap-shop", "Car wrap shop: process and before/after reel", "auto"),
   vid("car-reel-dealership", "Car dealership: talking-head reel with macro details", "auto"),
   vid("kairos-endurance-spec-ad-reel", "KAIROS Motorsport: endurance racing spec ad", "auto"),
-  // ---- Sports ----
+  // ---- Sports & Fitness ----
   vid("haldryn-endurance-watch-spec-ad", "HALDRYN: black-and-white sports watch spec ad with voiceover", "sports"),
+  vid("gym-cinematic-dark-reel", "Cinematic gym reel: dark teal grade and beat-synced cuts", "sports"),
   // ---- Real Estate ----
   vid("luxury-home-tour-reel", "Luxury home tour: real estate listing reel", "realestate"),
   // ---- UGC ----

@@ -6,7 +6,7 @@
     { id: "reels", nome: "Reels & Social" },
     { id: "ai", nome: "AI Video Ads" },
     { id: "auto", nome: "Automotive" },
-    { id: "sports", nome: "Sports" },
+    { id: "sports", nome: "Sports & Fitness" },
     { id: "realestate", nome: "Real Estate" },
     { id: "ugc", nome: "UGC" },
     { id: "travel", nome: "Travel" },
