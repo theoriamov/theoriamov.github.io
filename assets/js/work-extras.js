@@ -39,6 +39,7 @@ const WORK_EXTRAS = [
   vid("ai-knight-selfie", "AI video: medieval knight selfie", "ai"),
   // ---- YouTube ----
   vid("youtube-cinematic-promo", "Cinematic YouTube editing promo: hooks, B-roll, sound design and thumbnails", "youtube", false),
+  vid("faceless-top5-abandoned-places", "Faceless YouTube video: Top 5 abandoned places", "youtube", false),
   vid("binance-hack-youtube", "Binance hack: YouTube video hook with kinetic text and motion graphics", "youtube", false),
   vid("davis-garcia-boxing", "Davis vs Garcia: boxing YouTube video opening with fight analysis (Spanish)", "youtube", false),
   { tipo: "youtube", id: "fR-1Sz2qlPI", titulo: "Nelson Piquet's garage: long-form YouTube episode", categoria: "youtube" },
@@ -73,6 +74,7 @@ const WORK_EXTRAS = [
   vid("minimum-payment-trap", "The Minimum Payment Trap: finance documentary", "documentary", false),
   { tipo: "youtube", id: "1Na6ipU6JEE", titulo: "Pompeii, 72 AD: documentary edit", categoria: "documentary" },
   // ---- Motion Graphics ----
+  vid("motivation-vs-discipline-motion-reel", "Motivation vs Discipline: minimalist motion graphics reel", "motion"),
   vid("saas-launch-motion", "SaaS product launch: UI motion graphics (spec ad)", "motion", false),
   vid("herbal-pitahaya-retail-screen", "Herbal Pitahaya: ultra-wide retail screen animation", "motion", false),
   vid("dove-derma-retail-screen", "Dove Derma: ultra-wide retail screen animation (spec sample)", "motion", false),
@@ -93,4 +95,13 @@ const WORK_EXTRAS = [
   vid("silverado-the-sound-ad", "Chevy Silverado Trail Boss giveaway: \"The Sound\" ad with kinetic text", "auto"),
   vid("car-reel-wrap-shop", "Car wrap shop: process and before/after reel", "auto"),
   vid("car-reel-dealership", "Car dealership: talking-head reel with macro details", "auto"),
+  vid("kairos-endurance-spec-ad-reel", "KAIROS Motorsport: endurance racing spec ad", "auto"),
+  // ---- Sports ----
+  vid("haldryn-endurance-watch-spec-ad", "HALDRYN: black-and-white sports watch spec ad with voiceover", "sports"),
+  // ---- Real Estate ----
+  vid("luxury-home-tour-reel", "Luxury home tour: real estate listing reel", "realestate"),
+  // ---- UGC ----
+  vid("ugc-vitamin-c-serum-ad", "UGC-style ad: vitamin C serum (Portuguese)", "ugc"),
+  // ---- Travel ----
+  vid("maldives-resort-travel-reel", "Maldives resort: travel reel with animated route map", "travel"),
 ];
