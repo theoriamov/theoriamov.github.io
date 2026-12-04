@@ -67,6 +67,8 @@ const WORK_EXTRAS = [
   vid("undersea-cables-documentary", "Undersea internet cables: documentary YouTube video with 3D maps and motion graphics", ["documentary", "youtube"], false),
   vid("antarctica-shortcut-documentary", "Antarctica shortcut: geography documentary sample with maps and narration", "documentary", false),
   vid("cesium-137-goiania-documentary", "Cesium-137: the blue glow of Goiânia (documentary in Portuguese)", "documentary", false),
+  vid("plano-collor-1990-documentary", "Plano Collor: the day Brazil woke up without money (documentary in Portuguese, 90s TV style)", "documentary", false),
+  vid("fordlandia-amazon-documentary", "Fordlândia: the American city Henry Ford lost to the Amazon (documentary in Portuguese)", "documentary", false),
   vid("apollo-13-houston-problem-documentary", "Apollo 13: \"Houston, we've had a problem\" (documentary)", "documentary", false),
   vid("lake-tahoe-documentary", "Lake Tahoe: geography documentary with animated 3D maps", "documentary", false),
   { tipo: "youtube", id: "1bMs1gvvmUA", titulo: "Stalin's Secret: full WWII documentary on YouTube (archival footage, narration, maps)", categoria: "documentary" },
@@ -106,6 +108,7 @@ const WORK_EXTRAS = [
   vid("haldryn-endurance-watch-spec-ad", "HALDRYN: black-and-white sports watch spec ad with voiceover", "sports"),
   vid("gym-cinematic-dark-reel", "Cinematic gym reel: dark teal grade and beat-synced cuts", "sports"),
   vid("gym-golden-light-reel", "Cinematic gym reel: golden window light and slow motion", "sports"),
+  vid("football-velocity-edit-reel", "Football velocity edit: speed ramps, flashes and beat-synced cuts", "sports"),
   // ---- Real Estate ----
   vid("luxury-home-tour-reel", "Luxury home tour: real estate listing reel", "realestate"),
   // ---- UGC ----
