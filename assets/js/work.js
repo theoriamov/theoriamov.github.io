@@ -1,33 +1,32 @@
 /* Página em inglês para clientes da Upwork/Fiverr (work.html).
    Usa os mesmos vídeos do site (projetos.js), sem WhatsApp, Instagram ou contatos. */
 (() => {
+  // 8 abas (07/12/2026): nenhuma aba com menos de 5 vídeos. Categoria antiga cai na aba nova pelo JUNTAR.
   const CATS = [
     { id: "all", nome: "All work" },
     { id: "reels", nome: "Reels & Social" },
     { id: "ai", nome: "AI Video Ads" },
-    { id: "auto", nome: "Automotive" },
-    { id: "sports", nome: "Sports & Fitness" },
-    { id: "realestate", nome: "Real Estate" },
-    { id: "ugc", nome: "UGC" },
-    { id: "travel", nome: "Travel" },
-    { id: "fashion", nome: "Fashion" },
-    { id: "business", nome: "Brand & Business" },
-    { id: "food", nome: "Food & Restaurants" },
-    { id: "youtube", nome: "YouTube" },
-    { id: "clips", nome: "YouTube Clips" },
-    { id: "explainer", nome: "Animated Explainers" },
+    { id: "youtube", nome: "YouTube & Podcast Clips" },
     { id: "documentary", nome: "Documentary" },
-    { id: "motion", nome: "Motion Graphics" },
-    { id: "events", nome: "Events" },
+    { id: "motion", nome: "Motion Graphics & Animation" },
+    { id: "business", nome: "Brands & Ads" },
+    { id: "auto", nome: "Automotive" },
+    { id: "food", nome: "Food & Restaurants" },
   ];
+  const JUNTAR = { clips: "youtube", explainer: "motion", ugc: "reels", fashion: "reels", events: "reels", sports: "reels", realestate: "business", travel: "business" };
+  const juntar = (c) => [].concat(c).map((x) => JUNTAR[x] || x).filter((x, n, a) => a.indexOf(x) === n);
   // categoria do site (pt) -> categoria da página em inglês
-  const MAPA = { influencers: "reels", empresarial: "business", gastronomico: "food", youtube: "youtube", "motion-graphics": "motion", eventos: "events", "video-com-ia": "ai",
+  const MAPA = { influencers: "reels", empresarial: "business", gastronomico: "food", youtube: "youtube", "motion-graphics": "motion", eventos: "reels", "video-com-ia": "ai",
     documentario: "documentary", "portifolio-eua": "reels" };
   const NOMES = { "Aniversário": "Birthday Event", "Infográfico": "Infographic", "Frelas Gastronomia": "Restaurant Projects", "Lótus Contabilidade": "Lotus Accounting", "Mesa do Tempo": "Mesa do Tempo (YouTube)",
     "Explainers e Motion": "Motion design", "Reels": "Before and after reel", "Documentários": "Documentary" };
 
   // Quantos vídeos de cada cliente aparecem (os primeiros da lista). "padrao" vale para quem não estiver aqui.
-  const MAX_POR_CLIENTE = { padrao: 4, "Lótus Contabilidade": 4, "Grupo Capital": 4, "Nerdsburguer": 5, "Infográfico": 1, "Aniversário": 2,
+  const MAX_POR_CLIENTE = { padrao: 4, "Infográfico": 1, "Aniversário": 2,
+    // Mesmo cenário em todos os vídeos: só 2 de cada, para não parecer repetido (07/12/2026)
+    "Bluemetrix": 2, "Grupo Capital": 2, "Lótus Contabilidade": 2, "Frelas Gastronomia": 2, "7x7 Allan": 3, "Nerdsburguer": 4,
+    // Os 2 "before and after" desta pasta são os mesmos dos destaques (before-after-reel-3 e -5)
+    "portifolio-eua:Reels": 0,
     // YouTube: 5 no total (2 destaques do work-extras.js + 2 do 7x7 Allan + 1 da Mesa do Tempo)
     "youtube:7x7 Allan": 2, "youtube:Mesa do Tempo": 1 };
 
@@ -85,12 +84,15 @@
     "assets/midia/video-com-ia/comercial-de-perfume/01-perfume.mp4",
     "assets/midia/video-com-ia/minotauro-energy/01-bebida-dos-campeoes.mp4",
     "assets/midia/video-com-ia/minotauro-energy/02-energetico-blender.mp4",
+    // Frelas Gastronomia: 02 e 03 são o mesmo chef do 01; fica o 01 e o 04 (Safras do Cerrado)
+    "assets/midia/gastronomico/frelas-gastronomia/02-dhqpwrwrzwy.mp4",
+    "assets/midia/gastronomico/frelas-gastronomia/03-df-a0pgsle4.mp4",
   ]);
   const ocultos = new Set([...(typeof OCULTOS !== "undefined" ? OCULTOS : []), ...REPETIDOS]);
   const itens = [];
-  (typeof WORK_EXTRAS !== "undefined" ? WORK_EXTRAS : []).forEach((it) => itens.push({ ...it, cliente: it.titulo, cat: it.categoria, destaque: true }));
+  (typeof WORK_EXTRAS !== "undefined" ? WORK_EXTRAS : []).forEach((it) => itens.push({ ...it, cliente: it.titulo, cat: juntar(it.categoria), destaque: true }));
   (typeof PROJETOS !== "undefined" ? PROJETOS : []).forEach((p) => {
-    const cat = MAPA[p.categoria] || "reels";
+    const cat = juntar(MAPA[p.categoria] || "reels");
     p.itens.filter((it) => !ocultos.has(it.src) && !ocultos.has(`yt:${it.id}`))
       .slice(0, MAX_POR_CLIENTE[`${p.categoria}:${p.titulo}`] ?? MAX_POR_CLIENTE[p.titulo] ?? MAX_POR_CLIENTE.padrao)
       .forEach((it) => itens.push({ ...it, cliente: NOMES[p.titulo] || p.titulo, cat }));

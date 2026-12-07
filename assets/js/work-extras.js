@@ -4,7 +4,9 @@
    - YouTube:  { tipo: "youtube", id: "ID_DO_VIDEO", titulo: "...", categoria: "..." }
                (o ID é o que vem depois de "watch?v=" ou "youtu.be/")
    - Arquivo:  { tipo: "video", src: "assets/midia/extras/arquivo.mp4", poster: "assets/midia/extras/arquivo-thumb.jpg", vertical: true, titulo: "...", categoria: "..." }
-   categoria: reels | ai | youtube | clips | explainer | documentary | motion | food | business | auto | events
+   categoria (8 abas, desde 07/12/2026): reels | ai | youtube | documentary | motion | business | auto | food
+   (cortes de podcast = youtube; explainers animados = motion; UGC, moda, eventos, academia = reels;
+    imóveis, viagem, anúncio de produto = business). Não criar aba nova com menos de 5 vídeos.
    Para um vídeo aparecer em duas abas sem duplicar: categoria: ["documentary", "youtube"]
    ========================================================= */
 const X = "assets/midia/extras/";
@@ -47,21 +49,20 @@ const WORK_EXTRAS = [
   vid("youtube-editing-promo", "YouTube editing promo: motion graphics ad with portfolio clips", "youtube", false),
   { tipo: "youtube", id: "VHMRHH2D6nQ", titulo: "YouTube video built from a script with images and B-roll", categoria: "youtube" },
   { tipo: "youtube", id: "q1t6UABJddg", titulo: "5 watches I wouldn't buy without trying first: YouTube review", categoria: "youtube" },
-  { tipo: "youtube", id: "0gtZbfR_lnI", titulo: "Fiverr intro video: who I am and how I edit", categoria: "youtube" },
-  { tipo: "youtube", id: "BmCNkSZKHd8", titulo: "DIY water filter experiment: science YouTube video", categoria: "youtube" },
+    { tipo: "youtube", id: "BmCNkSZKHd8", titulo: "DIY water filter experiment: science YouTube video", categoria: "youtube" },
   { tipo: "youtube", id: "YvmUsIe6v_o", titulo: "35 fights unbeaten: boxing YouTube video (Spanish)", categoria: "youtube" },
   { tipo: "youtube", id: "GJ_xzg0lY8o", titulo: "6 Christmas ornament painting ideas: DIY YouTube video", categoria: "youtube" },
   // ---- YouTube Clips (cortes de vídeos longos) ----
-  vid("finance-clip-motion", "Finance clip: short cut from a long video with data-driven motion graphics", "clips"),
-  vid("podcast-wellness-reel", "Podcast clip: captions, B-roll and motion graphics for a wellness brand", "clips"),
-  vid("podcast-cut-speaker-reframe", "Podcast clip in Portuguese: speaker-tracking reframe and dynamic captions", "clips"),
+  vid("finance-clip-motion", "Finance clip: short cut from a long video with data-driven motion graphics", "youtube"),
+  vid("podcast-wellness-reel", "Podcast clip: captions, B-roll and motion graphics for a wellness brand", "youtube"),
+  vid("podcast-cut-speaker-reframe", "Podcast clip in Portuguese: speaker-tracking reframe and dynamic captions", "youtube"),
   // ---- Animated Explainers (faceless YouTube, illustration only) ----
-  vid("grandpa-max-full-explainer", "Grandpa Max: full 11-minute animated YouTube explainer (2D characters, charts and UI)", "explainer", false),
-  vid("psychology-animated-explainer", "Social psychology: hand-drawn animated YouTube explainer", "explainer", false),
-  vid("us-vs-mexico-map-explainer", "US vs Mexico: animated map explainer", "explainer", false),
-  vid("grandpa-max-brake-scam", "Explainer animation: how a brake-pad upsell works (2D motion)", "explainer", false),
-  vid("grandpa-max-chalkboard", "Chalkboard-style explainer animation with charts and characters", "explainer", false),
-  vid("dinosaur-explainer", "Dinosaur extinction explainer: kinetic text, UI and 3D Earth", "explainer", false),
+  vid("grandpa-max-full-explainer", "Grandpa Max: full 11-minute animated YouTube explainer (2D characters, charts and UI)", "motion", false),
+  vid("psychology-animated-explainer", "Social psychology: hand-drawn animated YouTube explainer", "motion", false),
+  vid("us-vs-mexico-map-explainer", "US vs Mexico: animated map explainer", "motion", false),
+  vid("grandpa-max-brake-scam", "Explainer animation: how a brake-pad upsell works (2D motion)", "motion", false),
+  vid("grandpa-max-chalkboard", "Chalkboard-style explainer animation with charts and characters", "motion", false),
+  vid("dinosaur-explainer", "Dinosaur extinction explainer: kinetic text, UI and 3D Earth", "motion", false),
   // ---- Documentary ----
   vid("documentary-process", "Documentary editing process: B-roll research, sound design and motion", "documentary", false),
   vid("undersea-cables-documentary", "Undersea internet cables: documentary YouTube video with 3D maps and motion graphics", ["documentary", "youtube"], false),
@@ -105,18 +106,18 @@ const WORK_EXTRAS = [
   vid("car-reel-dealership", "Car dealership: talking-head reel with macro details", "auto"),
   vid("kairos-endurance-spec-ad-reel", "KAIROS Motorsport: endurance racing spec ad", "auto"),
   // ---- Sports & Fitness ----
-  vid("haldryn-endurance-watch-spec-ad", "HALDRYN: black-and-white sports watch spec ad with voiceover", "sports"),
-  vid("gym-cinematic-dark-reel", "Cinematic gym reel: dark teal grade and beat-synced cuts", "sports"),
-  vid("gym-golden-light-reel", "Cinematic gym reel: golden window light and slow motion", "sports"),
-  vid("football-velocity-edit-reel", "Football velocity edit: speed ramps, flashes and beat-synced cuts", "sports"),
+  vid("haldryn-endurance-watch-spec-ad", "HALDRYN: black-and-white sports watch spec ad with voiceover", "business"),
+  vid("gym-cinematic-dark-reel", "Cinematic gym reel: dark teal grade and beat-synced cuts", "reels"),
+  vid("gym-golden-light-reel", "Cinematic gym reel: golden window light and slow motion", "reels"),
+  vid("football-velocity-edit-reel", "Football velocity edit: speed ramps, flashes and beat-synced cuts", "reels"),
   // ---- Real Estate ----
-  vid("luxury-home-tour-reel", "Luxury home tour: real estate listing reel", "realestate"),
+  vid("luxury-home-tour-reel", "Luxury home tour: real estate listing reel", "business"),
   // ---- UGC ----
-  vid("ugc-vitamin-c-serum-ad", "UGC-style ad: vitamin C serum (Portuguese)", "ugc"),
+  vid("ugc-vitamin-c-serum-ad", "UGC-style ad: vitamin C serum (Portuguese)", "reels"),
   // ---- Travel ----
-  vid("maldives-resort-travel-reel", "Maldives resort: travel reel with animated route map", "travel"),
+  vid("maldives-resort-travel-reel", "Maldives resort: travel reel with animated route map", "business"),
   // ---- Events ----
-  vid("solar-fest-aftermovie-reel", "SOLAR FEST: festival aftermovie reel", "events"),
+  vid("solar-fest-aftermovie-reel", "SOLAR FEST: festival aftermovie reel", "reels"),
   // ---- Fashion ----
-  vid("corisco-fit-check-fashion-reel", "CORISCO: fashion fit-check reel with flash transitions", "fashion"),
+  vid("corisco-fit-check-fashion-reel", "CORISCO: fashion fit-check reel with flash transitions", "reels"),
 ];
