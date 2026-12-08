@@ -4,9 +4,9 @@
    - YouTube:  { tipo: "youtube", id: "ID_DO_VIDEO", titulo: "...", categoria: "..." }
                (o ID é o que vem depois de "watch?v=" ou "youtu.be/")
    - Arquivo:  { tipo: "video", src: "assets/midia/extras/arquivo.mp4", poster: "assets/midia/extras/arquivo-thumb.jpg", vertical: true, titulo: "...", categoria: "..." }
-   categoria (8 abas, desde 07/12/2026): reels | ai | youtube | documentary | motion | business | auto | food
+   categoria (7 abas, desde 08/12/2026): reels | ai | youtube | documentary | motion | business | food
    (cortes de podcast = youtube; explainers animados = motion; UGC, moda, eventos, academia = reels;
-    imóveis, viagem, anúncio de produto = business). Não criar aba nova com menos de 5 vídeos.
+    imóveis, viagem, carros, anúncio de produto = business). Não criar aba nova com menos de 5 vídeos.
    Para um vídeo aparecer em duas abas sem duplicar: categoria: ["documentary", "youtube"]
    ========================================================= */
 const X = "assets/midia/extras/";
@@ -41,10 +41,12 @@ const WORK_EXTRAS = [
   vid("property-mailers-explainer", "Adocs Property Mailers: AI-made narrated product explainer with UI animation", "ai", false),
   vid("ai-knight-selfie", "AI video: medieval knight selfie", "ai"),
   // ---- YouTube ----
+  { tipo: "youtube", id: "qkkjGzhDDk8", titulo: "Ryan Garcia vs Gervonta Davis: full boxing story video for a YouTube channel (Spanish)", categoria: "youtube" },
+  { tipo: "youtube", id: "DLHHQUKzaJc", titulo: "David Haye vs Valuev: full boxing story video with freeze-frame punches (Spanish)", categoria: "youtube" },
+  { tipo: "youtube", id: "ovpGFQMu5x0", titulo: "Julio Cesar Chavez's revenge fight: full boxing story video (Spanish)", categoria: "youtube" },
   vid("youtube-cinematic-promo", "Cinematic YouTube editing promo: hooks, B-roll, sound design and thumbnails", "youtube", false),
   vid("faceless-top5-abandoned-places", "Faceless YouTube video: Top 5 abandoned places", "youtube", false),
   vid("binance-hack-youtube", "Binance hack: YouTube video hook with kinetic text and motion graphics", "youtube", false),
-  vid("davis-garcia-boxing", "Davis vs Garcia: boxing YouTube video opening with fight analysis (Spanish)", "youtube", false),
   { tipo: "youtube", id: "fR-1Sz2qlPI", titulo: "Nelson Piquet's garage: long-form YouTube episode", categoria: "youtube" },
   vid("youtube-editing-promo", "YouTube editing promo: motion graphics ad with portfolio clips", "youtube", false),
   { tipo: "youtube", id: "VHMRHH2D6nQ", titulo: "YouTube video built from a script with images and B-roll", categoria: "youtube" },
@@ -75,7 +77,6 @@ const WORK_EXTRAS = [
   { tipo: "youtube", id: "1bMs1gvvmUA", titulo: "Stalin's Secret: full WWII documentary on YouTube (archival footage, narration, maps)", categoria: "documentary" },
   vid("megalodon-documentary", "Megalodon: documentary edit with narration and sound design", "documentary", false),
   vid("trex-documentary", "T. rex: documentary editing sample (real footage only)", "documentary", false),
-  vid("stalin-war-documentary", "WWII archive documentary: archival footage, narration and sound design", "documentary", false),
   vid("vintage-war-documentary", "Archive documentary: vintage footage, titles and sound design", "documentary", false),
   vid("five-dollar-habit", "The 5 Dollar Habit: finance documentary", "documentary", false),
   vid("minimum-payment-trap", "The Minimum Payment Trap: finance documentary", "documentary", false),
@@ -103,8 +104,6 @@ const WORK_EXTRAS = [
   // ---- Automotive ----
   vid("silverado-win-this-ad", "Chevy Silverado Trail Boss giveaway: \"Win This\" dealership ad", "auto"),
   vid("silverado-the-sound-ad", "Chevy Silverado Trail Boss giveaway: \"The Sound\" ad with kinetic text", "auto"),
-  vid("car-reel-wrap-shop", "Car wrap shop: process and before/after reel", "auto"),
-  vid("car-reel-dealership", "Car dealership: talking-head reel with macro details", "auto"),
   vid("kairos-endurance-spec-ad-reel", "KAIROS Motorsport: endurance racing spec ad", "auto"),
   // ---- Sports & Fitness ----
   vid("haldryn-endurance-watch-spec-ad", "HALDRYN: black-and-white sports watch spec ad with voiceover", "business"),

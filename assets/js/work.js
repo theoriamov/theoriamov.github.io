@@ -1,7 +1,7 @@
 /* Página em inglês para clientes da Upwork/Fiverr (work.html).
    Usa os mesmos vídeos do site (projetos.js), sem WhatsApp, Instagram ou contatos. */
 (() => {
-  // 8 abas (07/12/2026): nenhuma aba com menos de 5 vídeos. Categoria antiga cai na aba nova pelo JUNTAR.
+  // 7 abas (08/12/2026; Automotive entrou em Brands & Ads): nenhuma aba com menos de 5 vídeos. Categoria antiga cai na aba nova pelo JUNTAR.
   const CATS = [
     { id: "all", nome: "All work" },
     { id: "reels", nome: "Reels & Social" },
@@ -10,10 +10,9 @@
     { id: "documentary", nome: "Documentary" },
     { id: "motion", nome: "Motion Graphics & Animation" },
     { id: "business", nome: "Brands & Ads" },
-    { id: "auto", nome: "Automotive" },
     { id: "food", nome: "Food & Restaurants" },
   ];
-  const JUNTAR = { clips: "youtube", explainer: "motion", ugc: "reels", fashion: "reels", events: "reels", sports: "reels", realestate: "business", travel: "business" };
+  const JUNTAR = { clips: "youtube", explainer: "motion", ugc: "reels", fashion: "reels", events: "reels", sports: "reels", realestate: "business", travel: "business", auto: "business" };
   const juntar = (c) => [].concat(c).map((x) => JUNTAR[x] || x).filter((x, n, a) => a.indexOf(x) === n);
   // categoria do site (pt) -> categoria da página em inglês
   const MAPA = { influencers: "reels", empresarial: "business", gastronomico: "food", youtube: "youtube", "motion-graphics": "motion", eventos: "reels", "video-com-ia": "ai",
@@ -85,6 +84,7 @@
     "assets/midia/video-com-ia/minotauro-energy/01-bebida-dos-campeoes.mp4",
     "assets/midia/video-com-ia/minotauro-energy/02-energetico-blender.mp4",
     // Frelas Gastronomia: 02 e 03 são o mesmo chef do 01; fica o 01 e o 04 (Safras do Cerrado)
+    "assets/midia/motion-graphics/juspago/02-filme-02.mp4",   // retirado pelo Pedro em 08/12/2026
     "assets/midia/gastronomico/frelas-gastronomia/02-dhqpwrwrzwy.mp4",
     "assets/midia/gastronomico/frelas-gastronomia/03-df-a0pgsle4.mp4",
   ]);
