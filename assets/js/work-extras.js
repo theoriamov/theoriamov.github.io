@@ -81,6 +81,7 @@ const WORK_EXTRAS = [
   vid("minimum-payment-trap", "The Minimum Payment Trap: finance documentary", "documentary", false),
   { tipo: "youtube", id: "1Na6ipU6JEE", titulo: "Pompeii, 72 AD: documentary edit", categoria: "documentary" },
   // ---- Motion Graphics ----
+  vid("funk-lab-ai-saas-explainer", "Funk Lab AI: SaaS product explainer with real UI, animated waveforms and sound design", "motion", false),
   vid("motivation-vs-discipline-motion-reel", "Motivation vs Discipline: minimalist motion graphics reel", "motion"),
   vid("kinetic-typography-music-reel", "Kinetic typography music reel: beat-synced text and neon grade", "motion"),
   vid("saas-launch-motion", "SaaS product launch: UI motion graphics (spec ad)", "motion", false),
